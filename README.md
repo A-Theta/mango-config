@@ -4,6 +4,9 @@ Based and taken inspiration from other projects.
 Shortcuts:
 
 ALT+T -> Terminal/Kitty
+
 ALT+Q -> Close app
+
 ALT+F -> Float
-and others stay similar
+
+and others stay similar to the default config
