@@ -1,7 +1,7 @@
 @import "themes/catppuccin-mocha.css";
 
 * {
-	font-family: "Iosevka Nerd Font", monospace;
+	font-family: "Hurmit Nerd Font", monospace;
 	font-size: 13px;
 	font-weight: 500;
 	color: @m_fg;
